@@ -7,11 +7,10 @@ const Page = async () => {
   return (
     <>
       <h3>Interview generation</h3>
-
+      {console.log(user)}
       <Agent
         userName={user?.name!}
         userId={user?.id}
-        profileImage={user?.profileURL}
         type="generate"
       />
     </>
